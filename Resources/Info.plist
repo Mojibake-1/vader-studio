@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>local.vaderstudio.mac</string>
+  <key>CFBundleName</key><string>黑武士配置台</string>
+  <key>CFBundleDisplayName</key><string>黑武士配置台</string>
+  <key>CFBundleExecutable</key><string>VaderStudio</string>
+  <key>CFBundleIconFile</key><string>StudioIcon</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.2</string>
+  <key>CFBundleVersion</key><string>3</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSMultipleInstancesProhibited</key><true/>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>NSHumanReadableCopyright</key><string>黑武士 4 Pro 非官方 macOS 配置工具</string>
+  <key>NSAccessibilityUsageDescription</key><string>启用 Mac 键鼠映射后，将你指定的手柄按键转换为键盘或鼠标操作。</string>
+  <key>CFBundleDocumentTypes</key><array><dict>
+    <key>CFBundleTypeName</key><string>黑武士手柄预设备份</string>
+    <key>LSItemContentTypes</key><array><string>local.vaderstudio.backup</string></array>
+    <key>CFBundleTypeRole</key><string>Editor</string><key>LSHandlerRank</key><string>Owner</string>
+  </dict></array>
+  <key>UTExportedTypeDeclarations</key><array><dict>
+    <key>UTTypeIdentifier</key><string>local.vaderstudio.backup</string><key>UTTypeDescription</key><string>黑武士手柄预设备份</string>
+    <key>UTTypeConformsTo</key><array><string>public.json</string></array>
+    <key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>v4backup</string></array></dict>
+  </dict></array>
+</dict></plist>

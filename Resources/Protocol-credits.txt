@@ -1,0 +1,6 @@
+黑武士配置台是面向飞智黑武士 4 Pro 的独立 macOS 工具。
+参考资料
+飞智黑武士 4 系列帮助中心　https://help.flydigi.com/docs/fk6fgtexhroeq72d
+flugdiggi　https://github.com/paulmiro/flugdiggi　Unlicense
+Flydigi Space Station for Mac　https://github.com/uiltonlopes/flydigi-space-station-mac　MIT
+本机实测固件 6.9.3.3，板载映射格式 3.1，灯效格式 2.0。
